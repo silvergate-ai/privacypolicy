@@ -1,16 +1,16 @@
-# Finora Privacy Policy
+# Wallet Cue Privacy Policy
 
 **Effective date: December 9, 2026**
 
 ## 1. Who we are
 
-Finora is published by **Silvergate-AI pvt ltd** (“we,” “us,” or “our”). For privacy questions or requests, contact us at **founders@silvergate-ai.com**.
+Wallet Cue is published by **Silvergate-AI pvt ltd** (“we,” “us,” or “our”). For privacy questions or requests, contact us at **founders@silvergate-ai.com**.
 
-This policy describes how Finora handles information when you use the app.
+This policy describes how Wallet Cue handles information when you use the app.
 
-## 2. Information handled by Finora
+## 2. Information handled by Wallet Cue
 
-Finora lets you enter and manage information on your device, including:
+Wallet Cue lets you enter and manage information on your device, including:
 
 - **Profile and preferences:** name, date of birth, preferred currency, and financial-year start date.
 - **Financial records:** account names, account types, opening balances, dates, classifications, sub-classifications, and links between accounts and classifications.
@@ -21,7 +21,7 @@ The app uses this information to provide its features, such as organizing record
 
 ## 3. Where information is stored and sent
 
-Finora stores the information you enter in an on-device database. The current app does not require an account or provide cloud synchronization, and its app features do not send your financial records to a Finora-operated server. The current app implementation does not configure advertising or analytics SDKs.
+Wallet Cue stores the information you enter in an on-device database. The current app does not require an account or provide cloud synchronization, and its app features do not send your financial records to a Wallet Cue-operated server. The current app implementation does not configure advertising or analytics SDKs.
 
 Your operating system may back up app data according to your device and backup settings. Android backup is enabled in the current app configuration. We do not control the backup services or retention practices of your device or platform provider; refer to their privacy information and settings.
 
@@ -33,24 +33,24 @@ We do not receive a copy of a backup merely because you save or share it through
 
 ## 5. Disclosure and advertising
 
-Finora does not sell your financial records or use them for targeted advertising. The app does not automatically share records with other users. Information may be handled by your operating system, app store, file provider, or other service when you use their features; those providers operate under their own privacy policies.
+Wallet Cue does not sell your financial records or use them for targeted advertising. The app does not automatically share records with other users. Information may be handled by your operating system, app store, file provider, or other service when you use their features; those providers operate under their own privacy policies.
 
 ## 6. Retention and deletion
 
-Your records remain in the app's local storage until you delete them, replace them through an import, clear the app's data, or uninstall the app. You can export a copy of supported records from the Data Management screen. Deleting information from Finora does not delete copies you previously exported or copies retained in a device or platform backup. Manage those copies with the relevant device or service provider.
+Your records remain in the app's local storage until you delete them, replace them through an import, clear the app's data, or uninstall the app. You can export a copy of supported records from the Data Management screen. Deleting information from Wallet Cue does not delete copies you previously exported or copies retained in a device or platform backup. Manage those copies with the relevant device or service provider.
 
 ## 7. Security
 
-Finora stores records in the app's local database. The current implementation does not add a separate encryption layer to that database. Protect your device with its available security controls and use care when saving or sharing backup files. Device-level security and backup behavior depend on your operating system and settings. No method of storage or transmission can be guaranteed completely secure.
+Wallet Cue stores records in the app's local database. The current implementation does not add a separate encryption layer to that database. Protect your device with its available security controls and use care when saving or sharing backup files. Device-level security and backup behavior depend on your operating system and settings. No method of storage or transmission can be guaranteed completely secure.
 
 ## 8. Your choices and privacy rights
 
-You can review and change information using the app's available screens, export supported records, and delete records using the available controls or by clearing the app's data. Because the current app does not send your records to a Finora server, we do not have a server-side copy of those records to retrieve or delete. Depending on where you live, you may have additional privacy rights. Contact us using the details above with questions or requests concerning information we may hold.
+You can review and change information using the app's available screens, export supported records, and delete records using the available controls or by clearing the app's data. Because the current app does not send your records to a Wallet Cue server, we do not have a server-side copy of those records to retrieve or delete. Depending on where you live, you may have additional privacy rights. Contact us using the details above with questions or requests concerning information we may hold.
 
 ## 9. Children's privacy
 
-The app does not verify a user's age. A parent or guardian should supervise a child's use of Finora. If a child has entered information, the parent or guardian can remove it by clearing the app's data or uninstalling the app, and can contact us using the details above if further assistance is needed.
+The app does not verify a user's age. A parent or guardian should supervise a child's use of Wallet Cue. If a child has entered information, the parent or guardian can remove it by clearing the app's data or uninstalling the app, and can contact us using the details above if further assistance is needed.
 
 ## 10. Changes to this policy
 
-We may update this policy as Finora changes. We will update the effective date at the top when a revised policy is published. Please review the policy periodically.
+We may update this policy as Wallet Cue changes. We will update the effective date at the top when a revised policy is published. Please review the policy periodically.
