@@ -1,0 +1,23 @@
+# Privacy policy for Enemy Down: Last Stand
+
+**Draft for owner review before publication.** Effective date, privacy contact, distribution channels, any platform-specific processing and store disclosures require confirmation by SilverGate AI.
+
+## Game data
+
+The game stores progress and preferences, including unlocked and cleared stages, high score, difficulty, visual theme and mute state. In a standalone browser or Android package this is stored in the application's browser storage on the device, with an in-memory fallback when storage is unavailable. Removing site or application data can remove this progress. Android's generated configuration permits platform backup; actual backup behavior depends on the device and platform settings.
+
+When running in a Pillowfort environment, the game also attempts to read and write progress using the Pillowfort storage interface. The operator must confirm that service's data handling, retention and any associated privacy notice before publication. The game recognizes older StrikeForce save keys where those keys are available in the same storage context. The new Android application ID does not automatically access the old app's private data.
+
+## Network and third parties
+
+The source export's browser HTML references scripts hosted by Google and jsDelivr and may use Pillowfort storage and touch controls. Connecting to those hosts can disclose ordinary network information such as an IP address to their operators. The repository-produced web and Android builds remove those external script tags and bundle the game and its assets locally. The Android package declares Internet access; runtime behavior on a device and any services supplied by a distribution platform have not been independently audited.
+
+No advertising or analytics integration was identified in the reviewed game source and declared dependencies. This review does not establish that every hosting or distribution service is free of analytics, advertising, diagnostics or other collection. The owner must confirm those services and update this policy and applicable store disclosures before publication.
+
+## Permissions and offline use
+
+The inspected Android package requests Internet access and declares an app-specific non-exported receiver permission. No camera, microphone or location permissions were identified in its packaged permission list. The generated web and Android builds include the game assets for offline use, but full offline gameplay on physical Android hardware remains to be verified.
+
+## Contact and choices
+
+Players can clear local game data through their browser or Android settings. Such deletion may erase progress. The owner must provide a valid privacy contact, applicable rights and request procedures, retention details, and any relevant age or jurisdictional disclosures before this draft is published.
